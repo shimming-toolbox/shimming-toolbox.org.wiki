@@ -1,3 +1,10 @@
+# Build on GH pages
+
+
+
+
+# Build locally
+
 Do only once
 ~~~
 pip install mkdocs
