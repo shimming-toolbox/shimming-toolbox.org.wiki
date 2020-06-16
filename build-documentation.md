@@ -1,6 +1,7 @@
 Do only once
 ~~~
 pip install mkdocs
+pip install mkdocs-material
 ~~~
 
 Do each time you wish to build the doc
