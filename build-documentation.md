@@ -1,8 +1,3 @@
-# Build on GH pages
-
-
-
-
 # Build locally
 
 Do only once
